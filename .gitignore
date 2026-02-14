@@ -1,0 +1,67 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ===== Pytest / coverage =====
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+pytest.xml
+
+# ===== Type check / linters =====
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# ===== IDEs =====
+.idea/
+.vscode/
+*.iml
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===== Logs =====
+*.log
+
+# ===== Env / secrets =====
+.env
+.env.*
+*.pem
+*.key
+
+# ===== Docker =====
+# Local override file (if you use it)
+docker-compose.override.yml
+
+# ===== Alembic =====
+# Keep migrations in git, ignore only pyc
+alembic/versions/__pycache__/
+
+# ===== Local DB / backups =====
+*.sqlite3
+*.db
+*.dump
+*.bak
+
+# ===== Misc =====
+.cache/
